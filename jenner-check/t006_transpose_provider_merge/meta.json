@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_transpose_provider_merge",
+  "source_file": "pull_dementia_dx/dementia_providers_carmrg.sas",
+  "source_blob_sha": "9a2cf2206a87362b35a647330a2948494dbe1c4",
+  "source_commit": "b38bc81efbb59820acea6ffc765a67074b2700d6",
+  "notes": "Transposes carrier-line and carrier-header claims extracts to claim_id level (8 PROC TRANSPOSE calls via the script's own %transpose macro), merges them, and cross-checks diagnosis dates between the provider-merged file and the dementia-dx file via PROC FREQ. Original 'addrugs.adrd_dxprv_car_2002_2016', 'addrugs.adrd_dxprv_car_r2002_2016' and 'dementia.adrd_dx_carmrg_2002_2016' (restricted-claims-derived extracts, not in the repo) replaced with three 5-row fabricated tables carrying only the fields the SQL/TRANSPOSE/merge logic reads; one row's dates were deliberately offset by 1 day so the datematch=0 diagnostic branch is genuinely exercised. All PROC SQL/PROC TRANSPOSE/DATA merge/PROC FREQ logic copied unchanged."
+}

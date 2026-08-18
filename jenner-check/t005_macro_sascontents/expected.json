@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T21:10:00Z",
+  "_captured_run_id": "r_9f0137ad0a5b47a8b80db40ecc25ec0d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "MPRINT(SASCONTENTS):   proc printto print=\"./benestat_mock.contents.txt\" new;",
+    "NOTE: PROC CONTENTS completed: 8 observations, 9 variables",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: Read 38 rows from ./benestat_mock.contents.txt."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

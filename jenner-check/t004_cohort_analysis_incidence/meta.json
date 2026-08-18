@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cohort_analysis_incidence",
+  "source_file": "analysis/cohort_analysis_incidence.sas",
+  "source_blob_sha": "9b169ec48975f5cdde9b54e707d53a6bcf847a4",
+  "source_commit": "b38bc81efbb59820acea6ffc765a67074b2700d6",
+  "notes": "Computes 2008/2009 ADRD incidence rates (person-years denominator, handling death/diagnosis-date censoring with MIN()/MDY()) plus follow-up-level missingness flags, then PROC MEANS by race_bg*sex with sum/mean/LCLM/UCLM statistics. Original 'set proj.confirmation_analytical_geo' (a restricted-claims-derived beneficiary extract, not in the repo) replaced with 16 fabricated beneficiaries carrying the fields the incidence/missingness logic reads (birth_date, firstadrddt, death_date, insamp2008/2009, inc2008/2009, den2008/2009, level2, level3, race_bg, sex). All DATA/PROC UNIVARIATE/PROC MEANS logic copied unchanged; ods excel output step dropped in favor of the PROC PRINT already present."
+}

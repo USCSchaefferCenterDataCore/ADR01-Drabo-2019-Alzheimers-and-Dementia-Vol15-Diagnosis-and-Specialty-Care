@@ -1,0 +1,76 @@
+Initial AD Diagnosis and Time to Follow Up
+
+Initial AD Diagnosis and Time to Follow Up
+
+Initial AD Diagnosis and Time to Follow Up
+
+Initial AD Diagnosis and Time to Follow Up
+
+                                                                  The FREQ Procedure
+
+Table of prv by dx
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+prv |         1 |      Total
+----+-----------+-----------
+1   |         5 |          5
+    |    100.00 |     100.00
+    |    100.00 |     100.00
+    |    100.00 |     100.00
+----+-----------+-----------
+Total |         5 |          5
+
+
+                                       Cumulative    Cumulative
+datematch    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                    1     20.00            1        20.00
+1                    4     80.00            5       100.00
+Initial AD Diagnosis and Time to Follow Up
+
+
+  Obs   bene_id  year    claim_id   demdx_dt    prvdate  demdx_dt1   demdx_dt  linedx_dt1
+-----  --------  ----  ----------  ---------  ---------  ---------  ---------  ----------
+    3  SYN00003  2010  CLM0001003  21MAR2010  20MAR2010  20MAR2010  21MAR2010   20MAR2010
+
+Initial AD Diagnosis and Time to Follow Up
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: adrd_dxprv_carmrg_final_2002_2016
+Observations:  5
+Variables:     10
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----
+  1  bene_id    Char     10          
+  2  claim_id   Char     15          
+  3  demdx_dt    Num      8  DATE9.  
+  4  hcfaspcl1   Num      8          
+  5  prf_npi1    Num      8          
+  6  prf_upin1  Char      8          
+  7  prgrpnpi1   Num      8          
+  8  rfr_npi1    Num      8          
+  9  rfr_upin1  Char      8          
+ 10  year        Num      8          
+
+-------------------------------------------------------------------------------
+
+Initial AD Diagnosis and Time to Follow Up
+
+
+  Obs   bene_id  year    claim_id   demdx_dt  hcfaspcl1    prf_npi1  prf_upin1  rfr_upin1    rfr_npi1   prgrpnpi1
+-----  --------  ----  ----------  ---------  ---------  ----------  ---------  ---------  ----------  ----------
+    1  SYN00001  2009  CLM0001001  01JAN2009         13  1234567890  A11111     B11111     1111111111  9876543210
+    2  SYN00002  2009  CLM0001002  15FEB2009         26  2234567890  A22222     B22222     2222222222  8876543210
+    3  SYN00003  2010  CLM0001003  21MAR2010         86  3234567890  A33333     B33333     3333333333  7876543210
+    4  SYN00004  2010  CLM0001004  05APR2010         38  4234567890  A44444     B44444     4444444444  6876543210
+    5  SYN00005  2011  CLM0001005  30MAY2011         27  5234567890  A55555     B55555     5555555555  5876543210

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T21:05:00Z",
+  "_captured_run_id": "r_89986a57ec824798b6c03d2252b76998",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote confirmation_analytical_geo (16 rows, 14 columns).",
+    "NOTE: Wrote confirmation_analytical_geo (16 rows, 24 columns).",
+    "NOTE: PROC PRINT completed: 16 observations printed, 8 variables",
+    "NOTE: PROC PRINT completed: 19 observations printed, 22 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

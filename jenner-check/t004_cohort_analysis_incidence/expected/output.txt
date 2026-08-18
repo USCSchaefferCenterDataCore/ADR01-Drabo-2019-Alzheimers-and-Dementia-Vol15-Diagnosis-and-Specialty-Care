@@ -1,0 +1,251 @@
+Initial AD Diagnosis and Time to Follow Up
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: confirmation_analytical_geo
+Observations:  16
+Variables:     14
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format     Label
+---  -----------  ----  -----  ---------  -----
+  1  bene_id      Char     10             
+  2  birth_date    Num      8  MMDDYY10.  
+  3  death_date    Num      8  MMDDYY10.  
+  4  den2008       Num      8             
+  5  den2009       Num      8             
+  6  firstadrddt   Num      8  MMDDYY10.  
+  7  inc2008       Num      8             
+  8  inc2009       Num      8             
+  9  insamp2008    Num      8             
+ 10  insamp2009    Num      8             
+ 11  level2       Char     20             
+ 12  level3       Char     20             
+ 13  race_bg      Char      1             
+ 14  sex          Char      1             
+
+-------------------------------------------------------------------------------
+
+Initial AD Diagnosis and Time to Follow Up
+
+                                                               The UNIVARIATE Procedure
+                                                            Variable:  inc0809_person_year
+
+                                                                       Moments
+
+N                                 15    Sum Weights                       15
+Mean                        0.663744    Sum Observations            9.956164
+Std Deviation               0.605815    Variance                    0.367012
+Skewness                    1.518467    Kurtosis                    1.670333
+Uncorrected SS             11.746519    Corrected SS                5.138172
+Coeff Variation            91.272404    Std Error Mean              0.156421
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.663744  Std Deviation  0.605815
+Median    0.427397  Variance       0.367012
+Mode      1.997260  Range          1.909589
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.087671
+1%          0.087671
+5%          0.087671
+10%         0.120548
+25% Q1      0.238356
+50% Median  0.427397
+75% Q3      0.860274
+90%         1.997260
+95%         1.997260
+99%         1.997260
+100% Max    1.997260
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.087671        15  0.805479         8
+0.120548         2  0.860274        10
+0.169863        16  0.945205         5
+0.238356         7  1.997260         3
+0.254795         4  1.997260        12
+
+
+                                                              Tests for Location: Mu0=0
+ 
+                                                   Test           -Statistic-    -----p Value------
+
+                                                   Student's t    t  4.243323    Pr > |t|    0.0008
+                                                   Sign           M       7.5    Pr >= |M|   <.0001
+                                                   Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                               The UNIVARIATE Procedure
+                                                             Variable:  inc08_person_year
+
+                                                                       Moments
+
+N                                  9    Sum Weights                        9
+Mean                        0.523896    Sum Observations            4.715068
+Std Deviation               0.318403    Variance                    0.101381
+Skewness                    0.630274    Kurtosis                   -1.121232
+Uncorrected SS              3.281254    Corrected SS                0.811046
+Coeff Variation            60.776006    Std Error Mean              0.106134
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.523896  Std Deviation  0.318403
+Median    0.416438  Variance       0.101381
+Mode      1.000000  Range          0.830137
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.169863
+1%          0.169863
+5%          0.169863
+10%         0.169863
+25% Q1      0.254795
+50% Median  0.416438
+75% Q3      0.690411
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.169863        16  0.416438         1
+0.238356         7  0.602740        11
+0.254795         4  0.690411        14
+0.342466         9  1.000000         3
+0.416438         1  1.000000        12
+
+
+                                                              Tests for Location: Mu0=0
+ 
+                                                   Test           -Statistic-    -----p Value------
+
+                                                   Student's t    t  4.936159    Pr > |t|    0.0011
+                                                   Sign           M       4.5    Pr >= |M|   0.0039
+                                                   Signed Rank    S      22.5    Pr >= |S|   0.0039
+
+
+                                                               The UNIVARIATE Procedure
+                                                             Variable:  inc09_person_year
+
+                                                                       Moments
+
+N                                  8    Sum Weights                        8
+Mean                        0.655137    Sum Observations            5.241096
+Std Deviation               0.385929    Variance                    0.148941
+Skewness                   -0.764800    Kurtosis                   -1.425287
+Uncorrected SS              4.476224    Corrected SS                1.042589
+Coeff Variation            58.908147    Std Error Mean              0.136447
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.655137  Std Deviation  0.385929
+Median    0.832877  Variance       0.148941
+Mode      0.997260  Range          0.909589
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.087671
+1%          0.087671
+5%          0.087671
+10%         0.087671
+25% Q1      0.273973
+50% Median  0.832877
+75% Q3      0.971233
+90%         0.997260
+95%         0.997260
+99%         0.997260
+100% Max    0.997260
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.087671        15  0.805479         8
+0.120548         2  0.860274        10
+0.427397        13  0.945205         5
+0.805479         8  0.997260         3
+0.860274        10  0.997260        12
+
+
+                                                              Tests for Location: Mu0=0
+ 
+                                                   Test           -Statistic-    -----p Value------
+
+                                                   Student's t    t  4.801419    Pr > |t|    0.0020
+
+                                                   Sign           M         4    Pr >= |M|   0.0078
+                                                   Signed Rank    S        18    Pr >= |S|   0.0078
+
+Initial AD Diagnosis and Time to Follow Up
+
+
+  Obs  insamp2008  insamp2009  death_date  firstadrddt  inc0809_person_year  inc0809_num   bene_id  birth_date
+-----  ----------  ----------  ----------  -----------  -------------------  -----------  --------  ----------
+    1           1           1           .   06/01/2008         0.4164383562            1  SYN00001  03/12/1935
+    2           0           1  12/12/2010   02/14/2009         0.1205479452            1  SYN00002  07/22/1930
+    3           1           1           .            .          1.997260274            0  SYN00003  11/05/1938
+    4           1           0  09/09/2009   04/03/2008         0.2547945205            1  SYN00004  01/17/1932
+    5           0           1           .   12/12/2009         0.9452054795            1  SYN00005  09/30/1940
+    6           1           1  03/03/2011   07/19/2007                    .            0  SYN00006  05/08/1929
+    7           1           0           .   03/28/2008         0.2383561644            1  SYN00007  02/25/1936
+    8           0           1  06/06/2012   10/22/2009         0.8054794521            1  SYN00008  08/14/1933
+    9           1           0  01/01/2009   05/05/2008         0.3424657534            1  SYN00009  04/19/1927
+   10           0           1           .   11/11/2009         0.8602739726            1  SYN00010  12/01/1941
+   11           1           1           .   08/08/2008          0.602739726            1  SYN00011  06/06/1934
+   12           1           1           .            .          1.997260274            0  SYN00012  10/10/1928
+   13           0           1  12/12/2011   06/06/2009         0.4273972603            1  SYN00013  03/03/1937
+   14           1           0           .   09/09/2008         0.6904109589            1  SYN00014  07/07/1931
+   15           0           1  07/07/2013   02/02/2009         0.0876712329            1  SYN00015  11/11/1939
+   16           1           0  05/05/2009   03/03/2008         0.1698630137            1  SYN00016  01/01/1926
+
+Initial AD Diagnosis and Time to Follow Up
+
+
+  Obs  race_bg  sex  _TYPE_  _FREQ_  inc2008  inc2009  den2008  den2009  inc2008_level2miss  inc2009_level2miss  inc2008_level3miss  inc2009_level3miss  inc2008_miss  inc2009_miss  inc0809_person_year  inc0809_num   avg_inc2008   avg_inc2009   lclm_inc2008   lclm_inc2009  uclm_inc2008  uclm_inc2009
+-----  -------  ---  ------  ------  -------  -------  -------  -------  ------------------  ------------------  ------------------  ------------------  ------------  ------------  -------------------  -----------  ------------  ------------  -------------  -------------  ------------  ------------
+    1                     0      16        7        7       10       11                   .                   .                   .                   .             .             .         9.9561643837           13        0.4375        0.4375   0.1644892681   0.1644892681  0.7105107319  0.7105107319
+    2           1         1       8        2        5        3        7                   .                   .                   .                   .             .             .          5.778082192            7          0.25         0.625  -0.1370024865   0.1923180663  0.6370024865  1.0576819337
+    3           2         1       8        5        2        7        4                   .                   .                   .                   .             .             .         4.1780821917            6         0.625          0.25   0.1923180663  -0.1370024865  1.0576819337  0.6370024865
+    4  1                  2       7        5        3        5        4                   .                   .                   .                   .             .             .         2.3698630137            7  0.7142857143  0.4285714286   0.2630071977   -0.065779418  1.1655642309  0.9229222751
+    5  2                  2       3        1        2        1        2                   .                   .                   .                   .             .             .         1.6164383562            3  0.3333333333  0.6666666667  -1.1008842432  -0.7675509099  1.7675509099  2.1008842432
+    6  3                  2       1        0        1        0        1                   .                   .                   .                   .             .             .         0.9452054795            1             0             1              .              .             .             .
+    7  4                  2       1        0        0        1        1                   .                   .                   .                   .             .             .                    .            0             0             0              .              .             .             .
+    8  5                  2       2        0        1        1        2                   .                   .                   .                   .             .             .         2.8575342466            1             0           0.5              0  -5.8531023681             0  6.8531023681
+    9  6                  2       1        0        0        1        1                   .                   .                   .                   .             .             .          1.997260274            0             0             0              .              .             .             .
+   10  7                  2       1        1        0        1        0                   .                   .                   .                   .             .             .         0.1698630137            1             1             0              .              .             .             .
+   11  1        1         3       4        2        2        2        3                   .                   .                   .                   .             .             .         1.1698630138            4           0.5           0.5  -0.4186931155  -0.4186931155  1.4186931155  1.4186931155
+   12  1        2         3       3        3        1        3        1                   .                   .                   .                   .             .             .         1.1999999999            3             1  0.3333333333              1  -1.1008842432             1  1.7675509099
+   13  2        1         3       1        0        1        0        1                   .                   .                   .                   .             .             .         0.8054794521            1             0             1              .              .             .             .
+   14  2        2         3       2        1        1        1        1                   .                   .                   .                   .             .             .         0.8109589041            2           0.5           0.5  -5.8531023681  -5.8531023681  6.8531023681  6.8531023681
+   15  3        1         3       1        0        1        0        1                   .                   .                   .                   .             .             .         0.9452054795            1             0             1              .              .             .             .
+   16  4        2         3       1        0        0        1        1                   .                   .                   .                   .             .             .                    .            0             0             0              .              .             .             .
+   17  5        1         3       2        0        1        1        2                   .                   .                   .                   .             .             .         2.8575342466            1             0           0.5              0  -5.8531023681             0  6.8531023681
+   18  6        2         3       1        0        0        1        1                   .                   .                   .                   .             .             .          1.997260274            0             0             0              .              .             .             .
+   19  7        2         3       1        1        0        1        0                   .                   .                   .                   .             .             .         0.1698630137            1             1             0              .              .             .             .
+

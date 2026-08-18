@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_sascontents",
+  "source_file": "harmonize_ptabd_claims/sascontents.mac",
+  "source_blob_sha": "015e4ef33619e4964f915a77313cc8249ac6c78",
+  "source_commit": "b38bc81efbb59820acea6ffc765a67074b2700d6",
+  "notes": "harmonize_ptabd_claims/sascontents.mac is a macro library with no caller checked into this repo (it's %included and invoked from other pipeline scripts, e.g. clmids.sas and bsfall_allyrs.sas, against restricted-claims-derived files). This bundle copies the macro verbatim and calls it exactly as the pipeline does -- %sascontents(fn, lib=work, domeans=Y, contdir=./) -- against 8 fabricated beneficiaries carrying the claim-type presence flags (inip/insnf/inmed/inop/inhha/inhos/incar/indme) that benestat.clmid&year files carry. Exercises PROC PRINTTO output redirection + PROC CONTENTS + PROC MEANS inside a macro, then reads the redirected file back to show its contents in the log."
+}

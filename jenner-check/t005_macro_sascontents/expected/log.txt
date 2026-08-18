@@ -1,0 +1,71 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option COMPRESS changed to YES.
+NOTE: Option LS changed to 125.
+NOTE: Option PS changed to 50.
+NOTE: DATA benestat_mock
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote benestat_mock (8 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(SASCONTENTS):   proc printto print="./benestat_mock.contents.txt" new;
+MPRINT(SASCONTENTS):   proc contents data=work.benestat_mock position;
+MPRINT(SASCONTENTS):   run;
+MPRINT(SASCONTENTS):   proc means data=work.benestat_mock;
+MPRINT(SASCONTENTS):   run;
+MPRINT(SASCONTENTS):   proc printto;
+MPRINT(SASCONTENTS):   run;
+NOTE: PROC CONTENTS data=work.benestat_mock
+
+NOTE: PROC CONTENTS completed: 8 observations, 9 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+NOTE: Reading from fileref ./benestat_mock.contents.txt (benestat_mock.contents.txt)
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.benestat_mock
+Observations:  8
+Variables:     9
+
+Variables (in creation order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  bene_id   Char     10
+  2  inip       Num      8
+  3  insnf      Num      8
+  4  inmed      Num      8
+  5  inop       Num      8
+  6  inhha      Num      8
+  7  inhos      Num      8
+  8  incar      Num      8
+  9  indme      Num      8
+
+-------------------------------------------------------------------------------
+
+                                                     The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ inip            8      0.5000000      0.5345225      0.0000000      1.0000000
+ insnf           8      0.1250000      0.3535534      0.0000000      1.0000000
+ inmed           8      1.0000000      0.0000000      1.0000000      1.0000000
+ inop            8      0.6250000      0.5175492      0.0000000      1.0000000
+ inhha           8      0.2500000      0.4629100      0.0000000      1.0000000
+ inhos           8      0.1250000      0.3535534      0.0000000      1.0000000
+ incar           8      1.0000000      0.0000000      1.0000000      1.0000000
+ indme           8      0.3750000      0.5175492      0.0000000      1.0000000
+ -----------------------------------------------------------------------------
+
+
+NOTE: Read 38 rows from ./benestat_mock.contents.txt.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
