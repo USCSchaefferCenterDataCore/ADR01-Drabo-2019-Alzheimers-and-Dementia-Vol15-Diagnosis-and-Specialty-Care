@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_taxonomy_xw",
+  "source_file": "pull_dementia_dx/read_in_taxonomy_xw_2017.sas",
+  "source_blob_sha": "976ab2d12b4b510c84d21d613f7d44743f983e0",
+  "source_commit": "b38bc81efbb59820acea6ffc765a67074b2700d6",
+  "notes": "Reads the CMS Medicare Provider/Supplier-to-Healthcare-Provider-Taxonomy crosswalk (public dataset at https://data.cms.gov/Medicare-Enrollment/CROSSWALK-MEDICARE-PROVIDER-SUPPLIER-to-HEALTHCARE/j75i-rw8y, per the source comment) and runs PROC CONTENTS. Original infile/CSV path (a restricted-project working copy of the public file) replaced with 5 inline DATALINES rows built from real, published CMS specialty codes (13, 26, 27, 38, 86) and their NUCC taxonomy codes so the read/format/contents logic runs unchanged; added a PROC PRINT to show the parsed rows. libname redirected to WORK."
+}

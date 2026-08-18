@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sample_exclusions",
+  "source_file": "analysis/sample_exclusions.sas",
+  "source_blob_sha": "e10d78a99d15681121b6e4ee744b5bc93d44c07",
+  "source_commit": "b38bc81efbb59820acea6ffc765a67074b2700d6",
+  "notes": "Quantifies sample restrictions (FFS enrollment window, race-exclusion flag, prior-AD-diagnosis exclusion) via a merge + array + conditional multi-way DATA step output, then PROC UNIVARIATE person-year summaries and a diagnostic 'nonmatch' merge check. Original 'proj.ffs_samp_0414' and 'proj.confirmation_analytical_geo' (both restricted-claims-derived, not in the repo) replaced with 15 fabricated beneficiaries each, carrying only the fields the merges/array/IF logic reads (ffs2yr2008-2014, race_drop, firstadrddt, den2008, den2009). All DATA/PROC UNIVARIATE/PROC PRINT logic copied unchanged."
+}

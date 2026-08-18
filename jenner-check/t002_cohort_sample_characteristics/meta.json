@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cohort_sample_characteristics",
+  "source_file": "analysis/cohort_sample_characteristics.sas",
+  "source_blob_sha": "4b79f66563481680a688cb5694f74d9011352331",
+  "source_commit": "b38bc81efbb59820acea6ffc765a67074b2700d6",
+  "notes": "Cohort demographic characteristics table (sex/race/age-group, all vs. generalist-dx vs. specialist-dx subgroups) using the paper's own $raceft/$sexft/agegroup formats. Original 'set cohort.cohort_base' (a restricted-claims-derived beneficiary extract, not in the repo) replaced with 20 fabricated beneficiaries (synthetic SYN##### bene_id, invented birth/diagnosis dates, sex, race_bg, firstadrdspec) carrying only the six fields the DATA step reads. All PROC FREQ/PROC MEANS/merge logic copied unchanged; the ods excel output step dropped in favor of the PROC PRINT statements already present."
+}

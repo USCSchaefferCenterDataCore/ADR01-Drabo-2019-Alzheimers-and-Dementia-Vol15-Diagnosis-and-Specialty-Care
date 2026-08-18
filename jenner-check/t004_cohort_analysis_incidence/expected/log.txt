@@ -1,0 +1,45 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option TITLE changed to Initial AD Diagnosis and Time to Follow Up.
+NOTE: Option COMPRESS changed to YES.
+NOTE: Option LS changed to 150.
+NOTE: Option PS changed to 200.
+NOTE: Option ERRORS changed to 5.
+NOTE: Option ERRORCHECK changed to STRICT.
+NOTE: Option MERGENOBY changed to WARN.
+NOTE: Option VARLENCHK changed to ERROR.
+NOTE: Option DKRICOND changed to ERROR.
+NOTE: Option DKROCOND changed to ERROR.
+NOTE: Option MSGLEVEL changed to I.
+NOTE: DATA confirmation_analytical_geo
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote confirmation_analytical_geo (16 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library PROJ uses 1 concatenated paths.
+NOTE: PROC CONTENTS data=confirmation_analytical_geo
+
+NOTE: PROC CONTENTS completed: 16 observations, 14 variables
+NOTE: DATA confirmation_analytical_geo
+
+
+NOTE: Read 16 rows from confirmation_analytical_geo.
+NOTE: Wrote confirmation_analytical_geo (16 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: Option OBS changed to 100.
+NOTE: PROC PRINT data=confirmation_analytical_geo
+
+NOTE: PROC PRINT completed: 16 observations printed, 8 variables
+NOTE: Option OBS changed to MAX.
+NOTE: PROC MEANS
+NOTE: Output dataset sum has 19 observations and 22 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=sum
+
+NOTE: PROC PRINT completed: 19 observations printed, 22 variables

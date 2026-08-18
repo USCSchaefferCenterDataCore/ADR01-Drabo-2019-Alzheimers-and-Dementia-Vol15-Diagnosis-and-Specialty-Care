@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T21:00:00Z",
+  "_captured_run_id": "r_934b65c8693a4ae892c359f28e340dd1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sample (14 rows, 12 columns).",
+    "NOTE: Wrote sample1 (11 rows, 12 columns).",
+    "NOTE: Wrote all_personyears (4 rows, 16 columns).",
+    "NOTE: Wrote nonmatch (4 rows, 14 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

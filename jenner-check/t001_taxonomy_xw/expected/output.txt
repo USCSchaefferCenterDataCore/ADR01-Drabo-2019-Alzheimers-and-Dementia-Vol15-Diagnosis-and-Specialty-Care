@@ -1,0 +1,32 @@
+Initial AD Diagnosis and Time to Follow Up
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: proj.taxonomy_xw_2017
+Observations:  5
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  ----------------------------------------
+  1  hcfaspcl       Char     12  $12.    Medicare Specialty Code
+  2  hcfaspcl_desc  Char     75  $75.    Medicare Provider/Supplier Type Description
+  3  taxonomy_code  Char     10  $10.    Provider Taxonomy Code
+  4  taxonomy_desc  Char    150  $150.   Provider Taxonomy Description
+
+-------------------------------------------------------------------------------
+
+Initial AD Diagnosis and Time to Follow Up
+
+
+  Obs  Medicare Specialty Code                                  Medicare Provider/Supplier Type Description  Provider Taxonomy Code                                                                                                                           Provider Taxonomy Description
+-----  -----------------------  ---------------------------------------------------------------------------  ----------------------  ------------------------------------------------------------------------------------------------------------------------------------------------------
+    1  13                       Neurology / Neuropsychiatry                                                  2084N0400X              Neurology
+    2  26                       Nephrology                                                                   207RN0300X              Nephrology
+    3  27                       Diagnostic Radiology                                                         2085R0202X              Diagnostic Radiology
+    4  38                       Geriatric Medicine                                                           207RG0300X              Geriatric Medicine
+    5  86                       Neuropsychiatry                                                              2084P0301X              Neuropsychiatry
+
